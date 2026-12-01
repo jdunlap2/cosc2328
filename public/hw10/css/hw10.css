@@ -1,2 +1,173 @@
 /* HW10 – COSC 2328 – Professor McCurry
    Implemented by: [Your Full Name] */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: #f4f6f9;
+  color: #1e2430;
+  line-height: 1.5;
+}
+
+.arena-container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+}
+
+.arena-header {
+  margin-bottom: 1.5rem;
+}
+
+.arena-header h1 {
+  margin: 0 0 0.25rem;
+}
+
+.banner-success {
+  padding: 0.85rem 1rem;
+  border-radius: 8px;
+  background-color: #e6f4ea;
+  border: 1px solid #34a853;
+  color: #137333;
+  font-weight: 600;
+}
+
+.banner-error {
+  padding: 0.85rem 1rem;
+  border-radius: 8px;
+  background-color: #fce8e6;
+  border: 1px solid #d93025;
+  color: #a50e0e;
+  font-weight: 600;
+}
+
+.battle-results {
+  background-color: #fff8e7;
+  border: 2px solid #d97706;
+  border-radius: 10px;
+  padding: 1.25rem;
+  margin: 1.5rem 0;
+}
+
+.fighters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.fighter {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.score {
+  font-weight: 700;
+  color: #1e2430;
+}
+
+.winner {
+  margin: 0.75rem 0 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #92400e;
+}
+
+.forms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.action-form {
+  background: #ffffff;
+  border: 1px solid #dce1e7;
+  border-radius: 10px;
+  padding: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.action-form h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1.1rem;
+}
+
+.action-form label {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.action-form input {
+  padding: 0.5rem 0.65rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.action-form button {
+  margin-top: 0.5rem;
+  padding: 0.6rem 0.9rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.action-form button:hover {
+  background-color: #1d4ed8;
+}
+
+.roster-section h2 {
+  margin-bottom: 0.9rem;
+}
+
+.monster-roster {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 1rem;
+}
+
+.monster-card {
+  background: #ffffff;
+  border: 1px solid #dce1e7;
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+.monster-card h3 {
+  margin: 0 0 0.25rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.monster-id {
+  font-size: 0.85rem;
+  color: #64748b;
+  font-weight: 600;
+}
+
+.monster-species {
+  margin: 0 0 0.75rem;
+  color: #475569;
+  font-size: 0.92rem;
+}
+
+.monster-stats {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+}

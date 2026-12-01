@@ -17,7 +17,7 @@ app.use(express.urlencoded({ extended: true }));
 
 app.use(cookieParser());                           // ADD — IC24
 app.use(session({                                  // ADD — IC24
-  secret: 'ic24-secret-key',
+  secret: 'cosc2328-secret-key',
   resave: false,
   saveUninitialized: false,
   cookie: { httpOnly: true, maxAge: 1000 * 60 * 60 }
@@ -52,6 +52,9 @@ app.use("/ic22", require("./routes/ic22-routes"));
 app.use("/ic23", require("./routes/ic23-routes"));
 
 app.use("/ic24", require("./routes/ic24-routes"));  // NEW — IC24: mount ic24 router
+
+app.use('/api/hw11', require('./routes/hw11-routes'));  // NEW — HW11
+
 
 app.listen(PORT, "0.0.0.0", () =>                        // 0.0.0.0 makes the server reachable from the droplet
   console.log(`Running on http://localhost:${PORT}`)
