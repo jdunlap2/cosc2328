@@ -1,0 +1,195 @@
+/* HW11 – COSC 2328 – Professor McCurry
+   hw11.css | Monster Arena: AJAX + My Team */
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #1a1a2e;
+  color: #e0e0e0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background: #16213e;
+  padding: 18px 30px;
+  border-bottom: 2px solid #e94560;
+  text-align: center;
+}
+header h1 { font-size: 1.6rem; color: #e94560; }
+header .subtitle { font-size: 0.85rem; color: #aaa; margin-top: 4px; }
+
+main {
+  display: flex;
+  gap: 24px;
+  padding: 24px 30px;
+  max-width: 1100px;
+  margin: 0 auto;
+  width: 100%;
+  flex: 1;
+}
+
+/* ── Roster ───────────────────────────────────────────────── */
+.roster-panel { flex: 2; }
+.roster-panel h2 { font-size: 1.1rem; color: #e94560; margin-bottom: 12px; }
+
+.status-msg {
+  min-height: 1.4em;
+  font-size: 0.85rem;
+  color: #7be87b;
+  margin-bottom: 10px;
+}
+
+#roster {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.monster-card {
+  background: #16213e;
+  border: 1px solid #0f3460;
+  border-radius: 8px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: border-color 0.2s;
+}
+.monster-card strong { font-size: 1rem; color: #fff; }
+.monster-card em     { font-size: 0.78rem; color: #aaa; }
+.monster-card span   { font-size: 0.82rem; color: #ccc; }
+
+.monster-card.on-team {
+  border-color: #e94560;
+  background: #1e1e3e;
+  box-shadow: 0 0 8px rgba(233, 69, 96, 0.3);
+}
+
+.card-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 6px;
+  flex-wrap: wrap;
+}
+
+.team-btn {
+  flex: 1;
+  padding: 5px 8px;
+  border: 1px solid #e94560;
+  background: transparent;
+  color: #e94560;
+  border-radius: 5px;
+  font-size: 0.78rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.team-btn:hover { background: #e94560; color: white; }
+.on-team .team-btn { background: #e94560; color: white; }
+
+.retire-inline-btn {
+  flex: 1;
+  padding: 5px 8px;
+  border: 1px solid #555;
+  background: transparent;
+  color: #aaa;
+  border-radius: 5px;
+  font-size: 0.78rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.retire-inline-btn:hover { border-color: #ff6b6b; color: #ff6b6b; }
+
+/* ── Side Panel ───────────────────────────────────────────── */
+.side-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 240px;
+}
+
+.control-box {
+  background: #16213e;
+  border: 1px solid #0f3460;
+  border-radius: 8px;
+  padding: 16px;
+}
+.control-box h3 {
+  font-size: 0.95rem;
+  color: #e94560;
+  margin-bottom: 12px;
+}
+
+.control-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.control-box label {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 0.8rem;
+  color: #aaa;
+}
+.control-box input[type="text"],
+.control-box input[type="number"] {
+  padding: 6px 8px;
+  background: #0f3460;
+  border: 1px solid #1a4a8a;
+  border-radius: 4px;
+  color: #e0e0e0;
+  font-size: 0.85rem;
+  width: 100%;
+}
+.control-box input:focus { outline: none; border-color: #e94560; }
+
+.control-box button[type="submit"],
+#retire-btn,
+#clear-team-btn {
+  margin-top: 8px;
+  padding: 8px 14px;
+  background: #e94560;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.2s;
+}
+.control-box button[type="submit"]:hover,
+#retire-btn:hover { background: #c73652; }
+#clear-team-btn { background: #555; }
+#clear-team-btn:hover { background: #333; }
+
+#retire-id {
+  padding: 6px 8px;
+  background: #0f3460;
+  border: 1px solid #1a4a8a;
+  border-radius: 4px;
+  color: #e0e0e0;
+  font-size: 0.85rem;
+  width: 100%;
+  margin-bottom: 4px;
+}
+
+.team-box #team-panel {
+  font-size: 0.85rem;
+  color: #ccc;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+.team-box #team-panel em { color: #777; font-style: italic; }
+
+footer {
+  text-align: center;
+  padding: 14px;
+  font-size: 0.75rem;
+  color: #555;
+  border-top: 1px solid #0f3460;
+}

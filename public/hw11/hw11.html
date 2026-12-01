@@ -1,0 +1,68 @@
+<!-- HW11 – COSC 2328 – Professor McCurry -->
+<!-- Monster Arena: AJAX + My Team -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HW11 — Monster Arena: My Team</title>
+  <link rel="stylesheet" href="css/hw11.css">
+</head>
+<body>
+
+  <header>
+    <h1>⚔️ Monster Arena — My Team</h1>
+    <p class="subtitle">AJAX + Session State · COSC 2328</p>
+  </header>
+
+  <main>
+
+    <!-- Left: Roster -->
+    <section class="roster-panel">
+      <h2>Full Roster</h2>
+      <p id="status" class="status-msg"></p>
+      <div id="roster"></div>
+    </section>
+
+    <!-- Right: Controls + My Team -->
+    <aside class="side-panel">
+
+      <!-- Recruit Form -->
+      <section class="control-box">
+        <h3>Recruit a Monster</h3>
+        <form id="recruit-form">
+          <label>Name <input type="text"   name="name"    required></label>
+          <label>Species <input type="text" name="species" required></label>
+          <label>Attack  <input type="number" name="attack"  min="1" required></label>
+          <label>Defense <input type="number" name="defense" min="1" required></label>
+          <label>HP      <input type="number" name="hp"      min="1" required></label>
+          <button type="submit">Recruit</button>
+        </form>
+      </section>
+
+      <!-- Retire by ID -->
+      <section class="control-box">
+        <h3>Retire by ID</h3>
+        <input id="retire-id" type="number" placeholder="Monster ID" min="1">
+        <button id="retire-btn">Retire</button>
+      </section>
+
+      <!-- My Team -->
+      <section class="control-box team-box">
+        <h3>⭐ My Team</h3>
+        <div id="team-panel">
+          <em>No monsters on your team yet. Click ☆ to add one.</em>
+        </div>
+        <button id="clear-team-btn">Clear Team</button>
+      </section>
+
+    </aside>
+  </main>
+
+  <footer>
+    <p>COSC 2328 · Web Development · Professor McCurry</p>
+  </footer>
+
+  <script src="js/hw11-script.js"></script>
+</body>
+</html>
